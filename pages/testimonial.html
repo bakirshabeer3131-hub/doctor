@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>testimonial</title>
+    <link href="../src/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body>
+    <!-- navbar -->
+    <header class=" sticky top-0 z-50 bg-[#e4f5f2] border-b-2 border-gray-400">
+
+        <div class="p-4 flex justify-between items-center font-serif">
+
+            <!-- Logo -->
+            <div class="">
+                <img class="w-36 md:w-44 " src="../assets/image/605fad25-group-2.png" alt="Logo">
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex gap-6 text-lg ">
+                <a class="hover:text-[#5B1DDD]" href="../index.html">Home</a>
+                <a class="hover:text-[#5B1DDD]" href="about.html">About Me</a>
+                <a class="hover:text-[#5B1DDD]" href="testimonial.html">Testimonial</a>
+                <a class="hover:text-[#5B1DDD]" href="blogs.html">Blog</a>
+            </nav>
+
+            <!-- Desktop Appointment Button -->
+            <div class="hidden md:block">
+                <button class="text-lg bg-[#BDE4DE] px-7 py-3 rounded-md
+        hover:text-[#5b1ddd] hover:bg-[#ffff]
+        hover:scale-110 transition duration-500">
+                    Appointment
+                </button>
+            </div>
+
+            <!-- Mobile Menu Icon -->
+            <button id="menuBtn" class="md:hidden text-3xl text-[#5B1DDD]" aria-label="Toggle menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu" class="hidden md:hidden flex-col  bg-[#e4f5f2] border-t border-gray-300 p-5">
+
+            <nav class="flex justify-between items-center w-full text-lg text-center ">
+
+                <a class="hover:text-[#5B1DDD]" href="../index.html">Home</a>
+                <a class="hover:text-[#5B1DDD]" href="about.html">About Me</a>
+                <a class="hover:text-[#5B1DDD]" href="testimonial.html">Testimonial</a>
+                <a class="hover:text-[#5B1DDD]" href="blogs.html">Blog</a>
+            </nav>
+            <div class="flex justify-center items-center w-full py-5">
+                <button class="bg-[#BDE4DE] w-50 p-3 rounded-md
+        hover:text-[#5b1ddd]  hover:bg-[#ffff]
+        hover:scale-106 transition duration-500">
+                    Appointment
+                </button>
+            </div>
+        </div>
+
+    </header>
+    <script>
+        let menuBtn = document.getElementById("menuBtn");
+        let mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", function () {
+
+            mobileMenu.classList.toggle("hidden");
+
+            if (mobileMenu.classList.contains("hidden")) {
+                menuBtn.innerHTML = "☰";
+                menuBtn.setAttribute("aria-expanded", "false");
+            } else {
+                menuBtn.innerHTML = "✕";
+                menuBtn.setAttribute("aria-expanded", "true");
+            }
+
+        });
+    </script>
+
+    <!-- hero -->
+    <section class="bg-[#e4f5f2] flex justify-center items-center py-5 h-80">
+        <div>
+            <h1 class="text-5xl font-bold">Testimonial</h1>
+            <div class=" h-30  flex justify-center items-center">
+                <button
+                    class=" px-10 py-4 border  hover:text-[#f87950] bg-[#f87950] hover:border-[#f87950] hover:bg-[#e4f5f2] text-white rounded-md  text-xl hover:scale-90 transition duration-500 ">
+                    <a href="../index.html"><i class="fa-solid fa-house "></i></a>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- reviews -->
+    <section class="py-5  flex bg-[#f6f2ff] justify-center items-center gap-x-36 gap-y-12  flex-wrap">
+        <div class="md:w-3/12 sm:w-full">
+            <p class="text-black-50 font-bold text-center text-xl">95%</p>
+            <p class="text-center text-xl text-gray-600 font-bold">positive Reviews</p>
+            <p class="text-center text-2xl text-gray-600">from My Setisfy client</p>
+        </div>
+        <div class="md:w-3/12 sm:w-full">
+            <p class="text-black-50 font-bold text-center text-xl">2.5k</p>
+            <p class="text-center text-xl text-gray-600 font-bold">positive Reviews</p>
+            <p class="text-center text-2xl text-gray-600 ">from My Setisfy client</p>
+        </div>
+        <div class="md:w-3/12 sm:w-full ">
+            <p class="text-black-50 font-bold text-center text-xl">50+</p>
+            <p class="text-center text-xl text-gray-600 font-bold">positive Reviews</p>
+            <p class="text-center text-2xl text-gray-600">from My Setisfy client</p>
+        </div>
+    </section>
+
+    <!-- testimonial -->
+    <section class="bg-[#f9f9f9]  p-4">
+        <div class="w-full flex-column  justify-center items-center pb-5">
+            <div class="w-full text-center  text-[#5b1ddd] font-bold py-5">
+                <p>Testimonial</p>
+            </div>
+            <div class="w-full text-center md:text-5xl sm:text-3xl  font-bold text-gray-900">
+                <h2>What my Patients Says</h2>
+            </div>
+            <div class="flex justify-center items-center  text-center ">
+                <p class="md:w-1/2 py-5 text-gray-800  font-Mulish font-medium">This is a great site for everything
+                    around the
+                    home, and it also has a useful section. You can see the best products.</p>
+            </div>
+        </div>
+        <div class="flex justify-center items-center gap-y-10 flex-wrap">
+            <div class="flex-column justify-center items-center  sm:w-full md:w-1/2 hover:cursor-grab ">
+                <div class="flex justify-center items-center  relative  py-5">
+                    <img class="w-25 h-25  rounded-full object-cover" src="../assets/image/fac7f8ff-image-2.png" alt="">
+
+                    <i class="fa-sharp fa-solid fa-quote-right text-6xl text-gray-300 pb-3 absolute right-0 top-0"></i>
+                </div>
+                <div class="flex justify-center items-center w-full p-3 py-5">
+                    <p class=" text-center ">Need a consultation regarding your treatment or diagnosis? I’m
+                        always
+                        ready to
+                        provide you
+                        with professional healthcare consulting that is offered at an affordable price. At MedoX, you
+                        can expect nothing less than the ultimate level of care</p>
+                </div>
+                <div class="flex justify-center items-center w-full text-[#f87950] py-2 gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="flex justify-center items-center w-full ">
+                    <h5 class=" font-bold ">Mathilde Langevin</h5>
+                </div>
+                <div class="flex justify-center items-center w-full  pb-5">
+                    <p class="font-extralight text-[#766f81]">CEO at apple</p>
+                </div>
+            </div>
+            <div class="flex-column justify-center items-center sm:w-full md:w-1/2 hover:cursor-grab ">
+                <div class="flex justify-center items-center  relative  py-5">
+                    <img class="w-25 h-25  rounded-full object-cover" src="../assets/image/testimonial-img2.png" alt="">
+
+                    <i class="fa-sharp fa-solid fa-quote-right text-6xl text-gray-300 pb-3 absolute right-0 top-0"></i>
+                </div>
+                <div class="flex justify-center items-center w-full p-3 py-5">
+                    <p class=" text-center ">Need a consultation regarding your treatment or diagnosis? I’m
+                        always
+                        ready to
+                        provide you
+                        with professional healthcare consulting that is offered at an affordable price. At MedoX, you
+                        can expect nothing less than the ultimate level of care</p>
+                </div>
+                <div class="flex justify-center items-center w-full text-[#f87950] py-2 gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="flex justify-center items-center w-full ">
+                    <h5 class=" font-bold ">Mathilde Langevin</h5>
+                </div>
+                <div class="flex justify-center items-center w-full  pb-5">
+                    <p class="font-extralight text-[#766f81]">CEO at apple</p>
+                </div>
+            </div>
+            <div class="flex-column justify-center items-center sm:w-full md:w-1/2 hover:cursor-grab ">
+                <div class="flex justify-center items-center  relative  py-5">
+                    <img class="w-25 h-25  rounded-full object-cover" src="../assets/image/patient-img3.png" alt="">
+
+                    <i class="fa-sharp fa-solid fa-quote-right text-6xl text-gray-300 pb-3 absolute right-0 top-0"></i>
+                </div>
+                <div class="flex justify-center items-center w-full p-3 py-5">
+                    <p class=" text-center ">Need a consultation regarding your treatment or diagnosis? I’m
+                        always
+                        ready to
+                        provide you
+                        with professional healthcare consulting that is offered at an affordable price. At MedoX, you
+                        can expect nothing less than the ultimate level of care</p>
+                </div>
+                <div class="flex justify-center items-center w-full text-[#f87950] py-2 gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="flex justify-center items-center w-full ">
+                    <h5 class=" font-bold ">Mathilde Langevin</h5>
+                </div>
+                <div class="flex justify-center items-center w-full  pb-5">
+                    <p class="font-extralight text-[#766f81]">CEO at apple</p>
+                </div>
+            </div>
+            <div class="flex-column justify-center items-center sm:w-full md:w-1/2 hover:cursor-grab ">
+                <div class="flex justify-center items-center  relative  py-5">
+                    <img class="w-25 h-25  rounded-full object-cover" src="../assets/image/patient-img4.png" alt="">
+
+                    <i class="fa-sharp fa-solid fa-quote-right text-6xl text-gray-300 pb-3 absolute right-0 top-0"></i>
+                </div>
+                <div class="flex justify-center items-center w-full p-3 py-5">
+                    <p class=" text-center ">Need a consultation regarding your treatment or diagnosis? I’m
+                        always
+                        ready to
+                        provide you
+                        with professional healthcare consulting that is offered at an affordable price. At MedoX, you
+                        can expect nothing less than the ultimate level of care</p>
+                </div>
+                <div class="flex justify-center items-center w-full text-[#f87950] py-2 gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="flex justify-center items-center w-full ">
+                    <h5 class=" font-bold ">Mathilde Langevin</h5>
+                </div>
+                <div class="flex justify-center items-center w-full  pb-5">
+                    <p class="font-extralight text-[#766f81]">CEO at apple</p>
+                </div>
+            </div>
+            <div class="flex-column justify-center items-center sm:w-full md:w-1/2 hover:cursor-grab ">
+                <div class="flex justify-center items-center  relative  py-5">
+                    <img class="w-25 h-25  rounded-full object-cover" src="../assets/image/patient-img5.png" alt="">
+
+                    <i class="fa-sharp fa-solid fa-quote-right text-6xl text-gray-300 pb-3 absolute right-0 top-0"></i>
+                </div>
+                <div class="flex justify-center items-center w-full p-3 py-5">
+                    <p class=" text-center ">Need a consultation regarding your treatment or diagnosis? I’m
+                        always
+                        ready to
+                        provide you
+                        with professional healthcare consulting that is offered at an affordable price. At MedoX, you
+                        can expect nothing less than the ultimate level of care</p>
+                </div>
+                <div class="flex justify-center items-center w-full text-[#f87950] py-2 gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="flex justify-center items-center w-full ">
+                    <h5 class=" font-bold ">Mathilde Langevin</h5>
+                </div>
+                <div class="flex justify-center items-center w-full  pb-5">
+                    <p class="font-extralight text-[#766f81]">CEO at apple</p>
+                </div>
+            </div>
+            <div class="flex-column justify-center items-center sm:w-full md:w-1/2 hover:cursor-grab ">
+                <div class="flex justify-center items-center  relative  py-5">
+                    <img class="w-25 h-25  rounded-full object-cover" src="../assets/image/patient-img6.png" alt="">
+
+                    <i class="fa-sharp fa-solid fa-quote-right text-6xl text-gray-300 pb-3 absolute right-0 top-0"></i>
+                </div>
+                <div class="flex justify-center items-center w-full p-3 py-5">
+                    <p class=" text-center ">Need a consultation regarding your treatment or diagnosis? I’m
+                        always
+                        ready to
+                        provide you
+                        with professional healthcare consulting that is offered at an affordable price. At MedoX, you
+                        can expect nothing less than the ultimate level of care</p>
+                </div>
+                <div class="flex justify-center items-center w-full text-[#f87950] py-2 gap-1">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="flex justify-center items-center w-full ">
+                    <h5 class=" font-bold ">Mathilde Langevin</h5>
+                </div>
+                <div class="flex justify-center items-center w-full pb-5">
+                    <p class="font-extralight text-[#766f81]">CEO at apple</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- sign page -->
+    <section class="w-full h-30 sm:h-40 md:h-40">
+        <div></div>
+    </section>
+    <section class="bg-black ">
+        <section class="flex justify-center items-center py-2 relative">
+            <div
+                class="sm:w-[90%] md:w-[90%] bg-[#fef8f4]  rounded-2xl py-4 flex-column justify-center items-center absolute">
+                <div class="w-full flex justify-center items-center p-5">
+                    <h2 class="text-center sm:w-9/12 md:w-8/12 md:text-4xl py-3 sm:text-3xl font-sans text-gray-900">
+                        Sign Up for an Appointment with
+                        the Doctor Today!</h2>
+                </div>
+                <div class="flex justify-center items-center text-center px-5 py-5">
+                    <div class=" bg-[#ffff] sm:w-full  md:w-1/2  rounded-md flex-wrap px-3 py-4">
+                        <input class=" py-3 md:w-100  sm:w-full outline-0 " type="text" "placeholder:text-sm"
+                            placeholder=" your Email Address">
+                        <button class="bg-[#f87950] font-bold rounded-md sm:w-full py-3 md:w-3/12">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+        <section class="bg-black  ">
+            <div class="">
+                <div class="w-full flex justify-center items-center my-4 pt-40 ">
+                    <img src="../assets/image/3fe1ac74-group-21.png" alt="">
+                </div>
+                <div class="border  py-10">
+                    <ul class="flex justify-center items-center gap-6 md:gap-20 flex-wrap">
+                        <li><a class="text-white hover:text-[#f87950]" href="">Home</a></li>
+                        <li><a class="text-white hover:text-[#f87950]" href="">About Me</a></li>
+                        <li><a class="text-white hover:text-[#f87950]" href="">Timetable</a></li>
+                        <li><a class="text-white hover:text-[#f87950]" href="">Reviews</a></li>
+                        <li><a class="text-white hover:text-[#f87950]" href="">Blog</a></li>
+                        <li><a class="text-white hover:text-[#f87950]" href="">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="pb-10 py-5">
+                    <ul class="flex justify-center items-center gap-10">
+                        <li>
+                            <div
+                                class="w-12 h-12 flex justify-center items-center rounded-full border border-gray-400 hover:scale-90 transition duration-200 hover:border-[#f87950] group hover:bg-[#f87950]">
+                                <i class="fa-brands fa-facebook-f text-gray-400 group-hover:text-gray-950"></i>
+                            </div>
+                        </li>
+                        <li>
+                            <div
+                                class="w-12 h-12 flex justify-center items-center rounded-full border border-gray-400 hover:scale-90 transition duration-200 hover:border-[#f87950] group hover:bg-[#f87950]">
+                                <i class="fa-brands fa-instagram text-gray-400 group-hover:text-gray-950"></i>
+                            </div>
+                        </li>
+                        <li>
+                            <div
+                                class="w-12 h-12 flex justify-center items-center rounded-full border border-gray-400 hover:scale-90 transition duration-200 hover:border-[#f87950] group hover:bg-[#f87950]">
+                                <i class="fa-brands fa-linkedin-in text-gray-400  group-hover:text-gray-950"></i>
+                            </div>
+                        </li>
+                        <li>
+                            <div
+                                class="w-12 h-12 flex justify-center items-center rounded-full border border-gray-400 hover:scale-90 transition duration-200 hover:border-[#f87950] group hover:bg-[#f87950]">
+                                <i class="fa-brands fa-youtube text-gray-400 group-hover:text-gray-950"></i>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="flex justify-center items-center ">
+            <div class="w-11/12 h-70">
+                <div class="elementor-custom-embed h-full">
+                    <iframe class="w-full  h-full rounded-t-2xl " loading="lazy"
+                        src="https://maps.google.com/maps?q=statue%20of%20liberty&amp;t=m&amp;z=10&amp;output=embed&amp;iwloc=near"
+                        title="statue of liberty" aria-label="statue of liberty"></iframe>
+                </div>
+            </div>
+        </section>
+        <section class="flex justify-center items-center w-full px-3">
+            <div class="sm:w-full   w-12/12  rounded-t-2xl flex justify-center items-center bg-[#ffff]">
+                <h2 class="text-gray-700 sm:px-0 text-center p-5">©2026 Templately copyright all right reserved</h2>
+            </div>
+        </section>
+    </section>
+
+</body>
+
+</html>
